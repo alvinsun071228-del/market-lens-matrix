@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T11:23:35.060Z",
+  "generatedAt": "2026-11-23T12:41:01.625Z",
   "contractVersion": "1.1",
   "brandId": "samsung",
   "totalModels": 24,
@@ -19,7 +19,7 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 131.25
         },
@@ -29,9 +29,9 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "JOD",
-          "priceUsd": 210.16
+          "priceUsd": 246.83
         },
         "sa": {
           "available": true,
@@ -39,7 +39,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 159.73
         },
@@ -48,9 +48,9 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 244.46
+          "priceUsd": 245.32
         }
       }
     },
@@ -69,9 +69,9 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 347.29
+          "priceUsd": 346.28
         }
       }
     },
@@ -89,25 +89,25 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "KWD",
-          "priceUsd": 137.81
+          "priceUsd": 137.67
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 155.86
+          "priceUsd": 154.02
         },
         "sa": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 159.73
         },
@@ -137,16 +137,16 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 175.34
+          "priceUsd": 173.5
         },
         "sa": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 173.07
         },
@@ -166,7 +166,7 @@
           ],
           "lastSeen": "2026-10-19",
           "currency": "TRY",
-          "priceUsd": 257.98
+          "priceUsd": 257.23
         }
       }
     },
@@ -184,18 +184,18 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
-          "priceUsd": 196.68
+          "priceUsd": 184.78
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 103.65
+          "priceUsd": 103.63
         },
         "sa": {
           "available": true,
@@ -203,18 +203,18 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
-          "priceUsd": 156.8
+          "priceUsd": 164.22
         },
         "tr": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 285.7
+          "priceUsd": 245.32
         }
       }
     },
@@ -234,7 +234,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 410.89
         },
@@ -243,7 +243,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "JOD",
           "priceUsd": 225.67
         },
@@ -252,18 +252,18 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "KWD",
-          "priceUsd": 173.14
+          "priceUsd": 172.97
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 231.19
+          "priceUsd": 231.16
         },
         "sa": {
           "available": true,
@@ -271,7 +271,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 210.4
         },
@@ -280,9 +280,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-02",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 337.36
+          "priceUsd": 336.39
         }
       }
     },
@@ -302,9 +302,9 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
-          "priceUsd": 451.74
+          "priceUsd": 251.06
         },
         "sa": {
           "available": true,
@@ -312,7 +312,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 292
         },
@@ -322,9 +322,9 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 257.98
+          "priceUsd": 385.86
         }
       }
     },
@@ -337,12 +337,21 @@
         "128GB"
       ],
       "countries": {
+        "ae": {
+          "available": true,
+          "channels": [
+            "official"
+          ],
+          "lastSeen": "2026-11-23",
+          "currency": "AED",
+          "priceUsd": 246.15
+        },
         "sa": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 239.73
         },
@@ -351,9 +360,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-02",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 386.98
+          "priceUsd": 385.86
         }
       }
     },
@@ -395,7 +404,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 514.36
         },
@@ -405,7 +414,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "JOD",
           "priceUsd": 444.29
         },
@@ -414,18 +423,18 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "KWD",
-          "priceUsd": 340.19
+          "priceUsd": 314.16
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 322.11
+          "priceUsd": 322.07
         },
         "sa": {
           "available": true,
@@ -433,7 +442,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 439.73
         },
@@ -442,9 +451,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 565.59
+          "priceUsd": 445.23
         }
       }
     },
@@ -463,9 +472,9 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 259.51
+          "priceUsd": 259.47
         },
         "sa": {
           "available": true,
@@ -473,7 +482,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 359.73
         }
@@ -495,7 +504,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 424.51
         },
@@ -505,7 +514,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "JOD",
           "priceUsd": 514.81
         },
@@ -514,18 +523,18 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "KWD",
-          "priceUsd": 353.03
+          "priceUsd": 352.67
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 311.46
+          "priceUsd": 311.42
         },
         "sa": {
           "available": true,
@@ -533,7 +542,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 506.4
         },
@@ -543,9 +552,9 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 654.9
+          "priceUsd": 653.01
         }
       }
     },
@@ -563,7 +572,7 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "JOD",
           "priceUsd": 423.13
         },
@@ -572,9 +581,9 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 376.4
+          "priceUsd": 363.37
         }
       }
     },
@@ -596,7 +605,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 871.07
         },
@@ -606,7 +615,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "JOD",
           "priceUsd": 576.87
         },
@@ -615,25 +624,25 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "KWD",
-          "priceUsd": 417.28
+          "priceUsd": 416.85
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 376.4
+          "priceUsd": 363.37
         },
         "qa": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "QAR",
           "priceUsd": 480.49
         },
@@ -643,7 +652,7 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 479.73
         },
@@ -653,9 +662,9 @@
             "official",
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 813.67
+          "priceUsd": 692.59
         }
       }
     },
@@ -673,7 +682,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 1013.07
         },
@@ -702,7 +711,7 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "QAR",
           "priceUsd": 1153.57
         },
@@ -711,7 +720,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 1413.07
         }
@@ -733,16 +742,16 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 571.23
+          "priceUsd": 571.16
         },
         "sa": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 893.07
         },
@@ -751,9 +760,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 932.74
+          "priceUsd": 930.05
         },
         "qa": {
           "available": true,
@@ -781,7 +790,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 1497.35
         },
@@ -790,16 +799,16 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 830.99
+          "priceUsd": 882.84
         },
         "qa": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "QAR",
           "priceUsd": 823.9
         },
@@ -808,18 +817,18 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
-          "priceUsd": 1786.4
+          "priceUsd": 1573.07
         },
         "tr": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 3145.58
+          "priceUsd": 3136.5
         }
       }
     },
@@ -839,7 +848,7 @@
           ],
           "lastSeen": "2026-10-12",
           "currency": "TRY",
-          "priceUsd": 1458.66
+          "priceUsd": 1454.46
         }
       }
     },
@@ -857,7 +866,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 1306.74
         },
@@ -866,7 +875,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 1413.07
         },
@@ -875,9 +884,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 1726.58
+          "priceUsd": 1721.6
         },
         "qa": {
           "available": true,
@@ -904,9 +913,9 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 846.58
+          "priceUsd": 846.48
         }
       }
     },
@@ -920,21 +929,12 @@
         "256GB"
       ],
       "countries": {
-        "ae": {
-          "available": true,
-          "channels": [
-            "official"
-          ],
-          "lastSeen": "2026-11-16",
-          "currency": "AED",
-          "priceUsd": 832.95
-        },
         "sa": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 746.4
         },
@@ -943,9 +943,18 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 1091.51
+          "priceUsd": 1088.36
+        },
+        "ae": {
+          "available": true,
+          "channels": [
+            "official"
+          ],
+          "lastSeen": "2026-11-16",
+          "currency": "AED",
+          "priceUsd": 832.95
         }
       }
     },
@@ -965,25 +974,25 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
-          "priceUsd": 2150.85
+          "priceUsd": 1715.18
         },
         "om": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 1010.49
+          "priceUsd": 1038.68
         },
         "qa": {
           "available": true,
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "QAR",
           "priceUsd": 1043.68
         },
@@ -992,7 +1001,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 1786.4
         },
@@ -1001,9 +1010,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 2976.89
+          "priceUsd": 2968.3
         }
       }
     },
@@ -1023,7 +1032,7 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "AED",
           "priceUsd": 1497.35
         },
@@ -1032,16 +1041,16 @@
           "channels": [
             "retail"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "OMR",
-          "priceUsd": 905.29
+          "priceUsd": 905.18
         },
         "sa": {
           "available": true,
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "SAR",
           "priceUsd": 1559.73
         },
@@ -1050,9 +1059,9 @@
           "channels": [
             "official"
           ],
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-23",
           "currency": "TRY",
-          "priceUsd": 2063.97
+          "priceUsd": 2058.01
         },
         "qa": {
           "available": true,
@@ -1151,6 +1160,7 @@
         "A16",
         "A17",
         "A17 5G",
+        "A18",
         "A27 5G",
         "A37 5G",
         "A57 5G",

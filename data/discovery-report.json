@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T11:23:35.060Z",
+  "generatedAt": "2026-11-23T12:41:01.625Z",
   "brands": [
     {
       "id": "samsung",
@@ -97,6 +97,7 @@
         "A16",
         "A17",
         "A17 5G",
+        "A18",
         "A27 5G",
         "A37 5G",
         "A57 5G",
@@ -256,22 +257,6 @@
       "model": "A57",
       "variant": "128GB",
       "error": "HTTP 403"
-    },
-    {
-      "id": "amazon-tr-a07-5g-128",
-      "name": "Amazon.com.tr · Galaxy A07 5G 128GB",
-      "country": "tr",
-      "model": "A07 5G",
-      "variant": "128GB",
-      "error": "amazon: pinned product page blocked (asin=B0H31J9RCG, attempts=4, captcha=false, page=\"Amazon.com.tr\")"
-    },
-    {
-      "id": "amazon-tr-a57-128",
-      "name": "Amazon.com.tr · Galaxy A57 5G 128GB",
-      "country": "tr",
-      "model": "A57 5G",
-      "variant": "128GB",
-      "error": "amazon: pinned product page blocked (asin=B0GY9G513M, attempts=4, captcha=false, page=\"Amazon.com.tr\")"
     },
     {
       "id": "orange-jo-a07-64",
@@ -439,6 +424,7 @@
         "128GB"
       ],
       "countries": [
+        "ae",
         "sa",
         "tr"
       ]
@@ -622,9 +608,9 @@
         "256GB"
       ],
       "countries": [
-        "ae",
         "sa",
-        "tr"
+        "tr",
+        "ae"
       ]
     },
     {
