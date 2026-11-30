@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T12:41:01.625Z",
+  "generatedAt": "2026-11-30T13:43:53.923Z",
   "brands": [
     {
       "id": "samsung",
@@ -197,7 +197,9 @@
     "jo": {
       "modelIds": [
         "A07",
+        "A08",
         "A17",
+        "A18",
         "A27 5G",
         "A37 5G",
         "A56 5G",
@@ -315,11 +317,11 @@
       "error": "no matching product price found"
     },
     {
-      "id": "xcite-kw-a57-128",
-      "name": "Xcite Kuwait · Galaxy A57 5G 128GB",
+      "id": "xcite-kw-a27-256",
+      "name": "Xcite Kuwait · Galaxy A27 5G 256GB",
       "country": "kw",
-      "model": "A57 5G",
-      "variant": "128GB",
+      "model": "A27 5G",
+      "variant": "256GB",
       "error": "no matching product price found"
     }
   ],
@@ -355,10 +357,10 @@
         "64GB"
       ],
       "countries": [
+        "ae",
         "kw",
         "om",
-        "sa",
-        "ae"
+        "sa"
       ]
     },
     {
@@ -369,9 +371,10 @@
         "64GB"
       ],
       "countries": [
+        "ae",
+        "jo",
         "om",
         "sa",
-        "ae",
         "tr"
       ]
     },
@@ -425,6 +428,7 @@
       ],
       "countries": [
         "ae",
+        "jo",
         "sa",
         "tr"
       ]
@@ -605,7 +609,8 @@
       "series": "Galaxy S",
       "variants": [
         "128GB",
-        "256GB"
+        "256GB",
+        "512GB"
       ],
       "countries": [
         "sa",
