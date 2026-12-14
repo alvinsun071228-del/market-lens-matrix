@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:31:35.552Z",
+  "generatedAt": "2026-12-14T19:17:26.887Z",
   "brands": [
     {
       "id": "samsung",
@@ -261,20 +261,12 @@
       "error": "HTTP 403"
     },
     {
-      "id": "amazon-ae-a17-5g-256",
-      "name": "Amazon.ae · Galaxy A17 5G 256GB",
-      "country": "ae",
-      "model": "A17 5G",
-      "variant": "256GB",
-      "error": "amazon: pinned product page blocked (asin=B0FQQYY9FQ, attempts=4, captcha=false, page=\"Amazon.ae\")"
-    },
-    {
-      "id": "amazon-ae-a27-256",
-      "name": "Amazon.ae · Galaxy A27 5G 256GB",
-      "country": "ae",
-      "model": "A27 5G",
-      "variant": "256GB",
-      "error": "amazon: pinned product page blocked (asin=B0HCWVFS7B, attempts=4, captcha=false, page=\"Amazon.ae\")"
+      "id": "amazon-tr-a07-128",
+      "name": "Amazon.com.tr · Galaxy A07 128GB",
+      "country": "tr",
+      "model": "A07",
+      "variant": "128GB",
+      "error": "amazon: no usable product (searchCards=48, verifyTried=1, pinned=1, captcha=false, softBlock=false, searchAttempts=1, notes=\"pinned B0FNR86H2Q implausible price\", title=\"Amazon.com.tr : Samsung Galaxy A07 128GB\")"
     },
     {
       "id": "orange-jo-a07-64",
@@ -309,6 +301,14 @@
       "error": "no matching product price found"
     },
     {
+      "id": "smartbuy-jo-a37-128",
+      "name": "SmartBuy Jordan · Galaxy A37 5G 128GB",
+      "country": "jo",
+      "model": "A37 5G",
+      "variant": "128GB",
+      "error": "no matching product price found"
+    },
+    {
       "id": "smartbuy-jo-a56-256",
       "name": "SmartBuy Jordan · Galaxy A56 5G 256GB",
       "country": "jo",
@@ -330,14 +330,6 @@
       "country": "kw",
       "model": "A17",
       "variant": "128GB",
-      "error": "no matching product price found"
-    },
-    {
-      "id": "xcite-kw-a17-256",
-      "name": "Xcite Kuwait · Galaxy A17 256GB",
-      "country": "kw",
-      "model": "A17",
-      "variant": "256GB",
       "error": "no matching product price found"
     },
     {
@@ -381,10 +373,10 @@
         "64GB"
       ],
       "countries": [
-        "ae",
         "kw",
         "om",
-        "sa"
+        "sa",
+        "ae"
       ]
     },
     {
@@ -395,11 +387,11 @@
         "64GB"
       ],
       "countries": [
-        "ae",
         "jo",
         "om",
         "sa",
-        "tr"
+        "tr",
+        "ae"
       ]
     },
     {
@@ -424,10 +416,10 @@
       ],
       "countries": [
         "ae",
-        "jo",
         "kw",
         "om",
         "sa",
+        "jo",
         "tr"
       ]
     },
@@ -637,9 +629,9 @@
         "512GB"
       ],
       "countries": [
+        "ae",
         "sa",
-        "tr",
-        "ae"
+        "tr"
       ]
     },
     {
